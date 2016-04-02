@@ -16,21 +16,21 @@ Always try to follow the best coding practices. It will help you to write a clea
 ## Licensing
 The code is Licensed with Apache License 2. For every code you write, add the following license header and modify the <Year>, <Name> and <E Number>
 
-/*
-*Copyright <Year> Hackers' Club, University Of Peradeniya
-*
-* Licensed under the Apache License, Version 2.0 (the "License");
-* you may not use this file except in compliance with the License.
-* You may obtain a copy of the License at
-*
-* http://www.apache.org/licenses/LICENSE-2.0
-*
-* Unless required by applicable law or agreed to in writing, software
-* distributed under the License is distributed on an "AS IS" BASIS,
-* WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-* See the License for the specific language governing permissions and
-* limitations under the License.
-* Author : <Your Name> <E Number>
-*/
+`/*`
+`*Copyright <Year> Hackers' Club, University Of Peradeniya`
+`*`
+`* Licensed under the Apache License, Version 2.0 (the "License");`
+`* you may not use this file except in compliance with the License.`
+`* You may obtain a copy of the License at`
+`*`
+`* http://www.apache.org/licenses/LICENSE-2.0`
+`*`
+`* Unless required by applicable law or agreed to in writing, software`
+`* distributed under the License is distributed on an "AS IS" BASIS,`
+`* WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.`
+`* See the License for the specific language governing permissions and`
+`* limitations under the License.`
+`* Author : <Your Name> <E Number>`
+`*/`
 
 Happy Coding.....!!!
